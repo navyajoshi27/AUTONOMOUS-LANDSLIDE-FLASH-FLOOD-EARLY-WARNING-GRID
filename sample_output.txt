@@ -1,0 +1,68 @@
+
+==============================================================
+  ALF-EWG | AUTONOMOUS LANDSLIDE & FLASH-FLOOD WARNING GRID
+==============================================================
+Academic simulation | CIC-211 | OOP Using C++
+
+---------------- ALF-EWG MAIN MENU ----------------
+1. Run complete sensor-grid demonstration
+2. Calculate landslide risk (rainfall + slope)
+3. Calculate soil/vibration risk
+4. View saved incident history
+5. Exit
+Select option: 
+==============================================================
+  ALF-EWG | AUTONOMOUS LANDSLIDE & FLASH-FLOOD WARNING GRID
+==============================================================
+
+[1] CYCLICAL SENSOR SWEEP (runtime polymorphism)
+[SENSOR] HYB-101 sampled telemetry for Rishikesh Sector.
+
+>>> SIREN SIMULATION: HIGH ALERT for Rishikesh Sector <<<
+[LOG] Incident committed to binary history.
+[SENSOR] HYB-102 sampled telemetry for Joshimath Sector.
+[LOG] Incident committed to binary history.
+[SENSOR] HYB-103 sampled telemetry for Chamoli Sector.
+
+>>> SIREN SIMULATION: CRITICAL ALERT for Chamoli Sector <<<
+[LOG] Incident committed to binary history.
+
+[2] REGIONAL HAZARD DASHBOARD
+ID     REGION                    HAZARD
+---------------------------------------
+101  Rishikesh Sector       78.2
+102  Joshimath Sector       58.6
+103  Chamoli Sector         92.8
+
+[3] FRIEND-CLASS TELEMETRY AUDIT
+[AUDIT] Station 103 raw metrics: rain=110.0 mm/h, soil=94.0%, vibration=26.0 Hz, river=7.5 m
+
+[4] OPERATOR OVERLOADING (+ and >)
+Combined cluster: 0    Rishikesh Sector + Joshimath Sector     68.4
+Higher hazard station: 101  Rishikesh Sector       78.2
+
+[5] PRIORITY-BASED EVACUATION ROUTING (highest risk first)
+  -> Chamoli Sector       risk=92.8
+  -> Rishikesh Sector     risk=78.2
+  -> Joshimath Sector     risk=58.6
+
+[6] PERSISTED INCIDENT HISTORY
+  Incident #101 | Rishikesh Sector | HIGH | 78.2
+  Incident #102 | Joshimath Sector | MODERATE | 58.6
+  Incident #103 | Chamoli Sector | CRITICAL | 92.8
+  Incident #101 | Rishikesh Sector | HIGH | 78.2
+  Incident #102 | Joshimath Sector | MODERATE | 58.6
+  Incident #103 | Chamoli Sector | CRITICAL | 92.8
+
+Network active station objects: 3
+Global highest alert: CRITICAL
+
+NOTE: This is a simulated academic prototype, not a certified life-safety system.
+
+---------------- ALF-EWG MAIN MENU ----------------
+1. Run complete sensor-grid demonstration
+2. Calculate landslide risk (rainfall + slope)
+3. Calculate soil/vibration risk
+4. View saved incident history
+5. Exit
+Select option: Exiting ALF-EWG. Stay safe.
